@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+# Challenge data belongs to HackerRank; copy it from the official starter repo.
+dataset/
+log.txt
+.claude/
